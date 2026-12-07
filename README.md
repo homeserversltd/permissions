@@ -1,3 +1,11 @@
+> [!NOTE]
+> **Founders Edition (Legacy) — Superseded by Sovereign 3**
+>
+> This repository is part of the original **HOMESERVER Founders Edition** stack and has been superseded by **Sovereign 3**.
+>
+> **Current Sovereign 3 replacement:** [Caduceus](https://github.com/HOMESERVERSLTD/caduceus) — the single-door control plane and trust model for Sovereign 3.
+> Learn more at **[arpaservers.com](https://arpaservers.com)**.
+
 # HOMESERVER Sudoers Policy Framework
 
 Enterprise-grade sudoers policy framework for the HOMESERVER digital sovereignty platform. Implements the principle of least privilege with granular access control for web-based system administration.
